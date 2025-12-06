@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 40vh;
+    display: grid;
+    place-items: center;
+}
+
+.container-img {
+    width: 60vw;
+    height: 27rem;
+    border-radius: 1rem;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    background-size: contain;
+
+    animation: gallery 14s linear infinite;
+}
+
+@keyframes gallery {
+    0% {
+        background-image: url(nature1.jpg);
+    }
+    20% {
+        background-image: url(nature2.jpg);
+    }
+    40% {
+        background-image: url(nature3.jpg);
+    }
+    60% {
+        background-image: url(nature4.jpg);
+    }
+    80% {
+        background-image: url(nature5.jpg);
+    }
+   
+}
+
